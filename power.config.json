@@ -1,8 +1,7 @@
 {
-  "appId": "392fc358-83a0-4a44-8c62-ab4e56943fed",
   "appDisplayName": "Pira",
   "description": "Pira - a Jira-inspired work management app (projects, issues, Kanban) backed by Dataverse.",
-  "environmentId": "00000000-0000-0000-0000-000000000000",
+  "environmentId": "<ENVIRONMENTID>",
   "buildPath": "./dist",
   "buildEntryPoint": "index.html",
   "logoPath": "./dist/icon-512.png",
